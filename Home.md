@@ -8,3 +8,4 @@ Bienvenue sur le wiki de Pense-Bet !
 * Documents :
     * [Cahier des charges](Cahier-des-charges)
     * [Diagrammes de base de données](Diagrammes-de-base-de-données)
+    * [Maquettes d'interfaces](Maquettes-d'interfaces)
