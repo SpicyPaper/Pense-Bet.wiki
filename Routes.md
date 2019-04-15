@@ -11,7 +11,6 @@
 /bet/user/created/progress/  
 /bet/user/created/finished/  
 /bet/user/created/closed/  
-/user/profile/  
 /login/  
 /logout/  
 /register/  
