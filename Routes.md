@@ -5,11 +5,11 @@
 /bet/{id}/participate/refuse/  
 /bet/create/  
 /bet/user/waiting/  
-/bet/user/progress/  
-/bet/user/finished/  
+/bet/user/active/  
+/bet/user/ended/  
 /bet/user/closed/  
-/bet/user/created/progress/  
-/bet/user/created/finished/  
+/bet/user/created/active/  
+/bet/user/created/ended/  
 /bet/user/created/closed/  
 /login/  
 /logout/  
