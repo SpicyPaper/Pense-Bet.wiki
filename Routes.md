@@ -4,11 +4,11 @@
 /bet/{id}/participate/accept/{agree}/  
 /bet/{id}/participate/refuse/  
 /bet/create/  
-/bet/waiting/  
-/bet/progress/  
-/bet/finished/  
-/bet/closed/  
-/bet/user/  
+/bet/user/waiting/  
+/bet/user/progress/  
+/bet/user/finished/  
+/bet/user/closed/  
+/bet/user/created/  
 /user/profile/  
 /login/  
 /logout/  
