@@ -8,7 +8,10 @@
 /bet/user/progress/  
 /bet/user/finished/  
 /bet/user/closed/  
-/bet/user/created/  
+/bet/user/created/waiting/  
+/bet/user/created/progress/  
+/bet/user/created/finished/  
+/bet/user/created/closed/  
 /user/profile/  
 /login/  
 /logout/  
