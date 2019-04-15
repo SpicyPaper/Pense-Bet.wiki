@@ -1,0 +1,15 @@
+/
+/bet/{id}/
+/bet/{id}/invite/
+/bet/{id}/participate/accept/{agree}/
+/bet/{id}/participate/refuse/
+/bet/create
+/bet/waiting/
+/bet/progress/
+/bet/finished/
+/bet/closed/
+/bet/user/
+/user/profile/
+/login/
+/logout/
+/register/
